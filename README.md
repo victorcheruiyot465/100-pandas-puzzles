@@ -75,3 +75,15 @@ If you feel like reading up on pandas before starting, the official documentatio
 - [Guilherme Samora's pandas exercises](https://github.com/guipsamora/pandas_exercises)
 
 There are may other excellent resources and books that are easily searchable and purchaseable.
+
+
+## Interactive studio
+
+Install `requirements-ui.txt` and launch the project view from the repository root:
+
+```bash
+pip install -r requirements-ui.txt
+streamlit run puzzle_studio.py
+```
+
+The original notebooks and analyses remain the source of record.
